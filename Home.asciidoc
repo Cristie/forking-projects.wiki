@@ -1,3 +1,5 @@
 Welcome to the https://github.com/Cristie/forking-projects[forking-projects] Wiki.
 
-Copyright(c)Chrristine Sindelar. All Rights Reserved.
+https://guides.github.com/activities/forking/[Forking Projects]
+
+Copyright(c)Christine Sindelar. All Rights Reserved.
